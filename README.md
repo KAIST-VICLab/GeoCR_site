@@ -1,7 +1,7 @@
 # GeoCR project page
 
 Source of the project page for **GeoCR: Learning a Generalist Cloud Removal Prior from Heterogeneous Observations**
-(Jeonghyeok Do, Munchurl Kim; KAIST; arXiv preprint, 2026).
+(Jeonghyeok Do, Munchurl Kim; KAIST; ICLR 2027).
 
 - Live page: https://kaist-viclab.github.io/GeoCR_site/
 - Code repository: https://github.com/KAIST-VICLab/GeoCR
@@ -32,7 +32,7 @@ static/images/            paper figures: *_1200.jpg / *_2000.jpg are inline, *_f
                           cloud_dist_graph_{dists,lpips}.png are the two graph panels, cloud_dist_graph.png their lightbox view;
                           og.jpg (social preview) and the logo files
 static/tiles/             per-method image tiles for the interactive gallery
-static/paper/GeoCR.pdf    the paper (PDF), opened by the Paper button and the navigation bar's Paper link
+static/paper/GeoCR.pdf    the arXiv version of the paper (PDF); the Paper links now open OpenReview
 ```
 
 ## Logo
@@ -42,8 +42,8 @@ The GeoCR logo is included: `static/images/logo.svg` is the hero title (its text
 `apple-touch-icon.png` are the browser and home-screen icons. The page title and headings use the logo's typeface, Outfit
 (loaded from Google Fonts), and the logo's colours (ink `#1C2738`, teal `#0E9294`).
 
-## arXiv link
+## Links
 
-The paper is on arXiv as [arXiv:2609.32510](https://arxiv.org/abs/2609.32510). The arXiv button, the footer's arXiv link
-and the BibTeX entry point to it. The Paper button and the navigation bar's Paper link open the hosted PDF,
-`static/paper/GeoCR.pdf`.
+- Paper: https://openreview.net/forum?id=ezxqO1qsZD (ICLR 2027, OpenReview)
+- arXiv: https://arxiv.org/abs/2609.32510
+- Code: https://github.com/KAIST-VICLab/GeoCR
